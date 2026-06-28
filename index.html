@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portafolio de Mara Vela</title>
+    <meta
+      name="description"
+      content="Portafolio personal de Mara Vela, diseñadora y desarrolladora frontend."
+    />
+    <meta name="author" content="Mara Vela" />
+    <meta
+      name="keywords"
+      content="portafolio, HTML, CSS, frontend, diseño, proyectos"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="logo" href="#home">Mara Vela</a>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="#about">Sobre mí</a>
+          <a href="#portfolio">Portafolio</a>
+          <a href="#contact">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">Diseñadora &amp; desarrolladora web</p>
+            <h1>Creo experiencias web que combinan estética, claridad y propósito.</h1>
+            <p class="hero-text">
+              Me apasiona traducir ideas complejas en interfaces simples,
+              accesibles y con personalidad.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#portfolio">Ver proyectos</a>
+              <a class="button secondary" href="#contact">Hablemos</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="profile-card">
+              <div class="profile-badge">UI • UX • Frontend</div>
+              <h2>Diseño con intención</h2>
+              <p>
+                Desde landing pages hasta productos digitales completos, cada
+ línea está pensada para conectar.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about-section">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">Sobre mí</p>
+            <h2>Una creadora curiosa que disfruta construir desde cero.</h2>
+            <p>
+              Soy una diseñadora y desarrolladora frontend con una mirada
+              orientada al detalle y al usuario. Me encanta convertir ideas en
+              productos visualmente atractivos y funcionales.
+            </p>
+            <p>
+              Cuando no estoy diseñando interfaces, me encuentro explorando
+              nuevas tipografías, colores y técnicas para mejorar la experiencia
+              de cada proyecto.
+            </p>
+          </div>
+          <div class="skills-card">
+            <h3>Habilidades</h3>
+            <ul>
+              <li>HTML5 y CSS3</li>
+              <li>Diseño responsive</li>
+              <li>Flexbox y CSS Grid</li>
+              <li>Accesibilidad web</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Portafolio</p>
+            <h2>Proyectos que mezclan estrategia y estética.</h2>
+            <p>
+              Aquí tienes una muestra de trabajos recientes pensados para marcar
+              una buena primera impresión.
+            </p>
+          </div>
+          <div class="portfolio-grid">
+            <article class="project-card">
+              <div class="project-visual visual-one" aria-hidden="true">
+                <span>01</span>
+              </div>
+              <h3>Landing de marca</h3>
+              <p>
+                Una página de presentación para una marca creativa con enfoque en
+                storytelling visual.
+              </p>
+              <a href="#">Ver proyecto</a>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-two" aria-hidden="true">
+                <span>02</span>
+              </div>
+              <h3>Dashboard minimalista</h3>
+              <p>
+                Un panel de datos elegante y claro, pensado para facilitar la
+                lectura rápida.
+              </p>
+              <a href="#">Ver proyecto</a>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-three" aria-hidden="true">
+                <span>03</span>
+              </div>
+              <h3>Tienda de productos</h3>
+              <p>
+                Una experiencia de compra organizada con enfoque en conversión y
+                navegación intuitiva.
+              </p>
+              <a href="#">Ver proyecto</a>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-four" aria-hidden="true">
+                <span>04</span>
+              </div>
+              <h3>Blog editorial</h3>
+              <p>
+                Un diseño editorial para contenidos, con jerarquía visual y una
+                lectura muy cómoda.
+              </p>
+              <a href="#">Ver proyecto</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="container contact-grid">
+          <div>
+            <p class="eyebrow">Contacto</p>
+            <h2>¿Tienes un proyecto en mente?</h2>
+            <p>
+              Me encantaría escuchar tus ideas y ayudar a convertirlas en una
+              propuesta visual potente.
+            </p>
+          </div>
+          <form class="contact-form">
+            <label for="name">Nombre</label>
+            <input id="name" name="name" type="text" placeholder="Tu nombre" />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="tu@email.com" />
+
+            <label for="message">Mensaje</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Cuéntame sobre tu idea"
+            ></textarea>
+
+            <button class="button primary" type="submit">Enviar mensaje</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 Mara Vela. Todos los derechos reservados.</p>
+        <div class="social-links">
+          <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
